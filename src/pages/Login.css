@@ -1,0 +1,125 @@
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.login__header {
+  text-align: center;
+}
+
+.login__title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 8px;
+}
+
+.login__subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.login__social {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login__divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-family: var(--font-body);
+}
+
+.login__divider::before,
+.login__divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.login__error {
+  padding: 12px 16px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 10px;
+  color: #ef4444;
+  font-size: 14px;
+  font-family: var(--font-body);
+  text-align: center;
+}
+
+[data-theme="light"] .login__error {
+  background: rgba(239, 68, 68, 0.06);
+  border-color: rgba(239, 68, 68, 0.15);
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login__options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login__remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.login__remember input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.login__forgot {
+  font-size: 13px;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: var(--font-body);
+  transition: color 0.2s;
+}
+
+.login__forgot:hover {
+  color: var(--accent-warm);
+  text-decoration: underline;
+}
+
+.login__alt {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.login__link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.login__link:hover {
+  color: var(--accent-warm);
+  text-decoration: underline;
+}

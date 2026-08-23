@@ -1,0 +1,110 @@
+.progress-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.progress-chart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-chart__header h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.progress-chart__range {
+  display: flex;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .progress-chart__range {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.progress-chart__range button {
+  padding: 4px 12px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+}
+
+.progress-chart__range button.active {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .progress-chart__range button.active {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-chart__views {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.progress-chart__view {
+  padding: 5px 14px;
+  border-radius: 100px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+}
+
+[data-theme="dark"] .progress-chart__view {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.progress-chart__view.active {
+  background: var(--accent);
+  color: #000;
+  border-color: var(--accent);
+}
+
+.progress-chart__view:hover:not(.active) {
+  border-color: var(--accent);
+}
+
+.progress-chart__canvas {
+  height: 220px;
+  min-height: 180px;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .progress-chart__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .progress-chart__views {
+    gap: 4px;
+  }
+
+  .progress-chart__canvas {
+    height: 180px;
+  }
+}

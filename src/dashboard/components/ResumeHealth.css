@@ -1,0 +1,100 @@
+.resume-health {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-health h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.resume-health__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.resume-health__ats {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-success, #34d399);
+  background: color-mix(in srgb, var(--accent-success, #34d399) 10%, transparent);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid color-mix(in srgb, var(--accent-success, #34d399) 20%, transparent);
+  font-family: var(--font-body);
+}
+
+.resume-health__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resume-health__list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.resume-health__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: opacity 0.2s;
+  margin-top: auto;
+}
+
+.resume-health__cta:hover {
+  opacity: 0.9;
+}
+
+.resume-health__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 0;
+  gap: 8px;
+}
+
+.resume-health__empty svg {
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.resume-health__empty p {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.resume-health__empty span {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-family: var(--font-body);
+}

@@ -1,0 +1,764 @@
+﻿.react-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-gap);
+}
+
+.react-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.react-page__header-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.react-page__header-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.react-page__header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.react-page__readiness-badge {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  padding: 6px 14px;
+  border-radius: 100px;
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+  font-family: var(--font-body);
+}
+
+.react-page__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px;
+  line-height: 1.3;
+}
+
+.react-page__subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.react-page__progress-overview {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  backdrop-filter: blur(12px);
+  align-items: center;
+}
+
+[data-theme="dark"] .react-page__progress-overview {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__progress-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.react-page__progress-ring {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.react-page__ring-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.react-page__ring-track {
+  stroke: var(--border);
+}
+
+[data-theme="dark"] .react-page__ring-track {
+  stroke: rgba(255, 255, 255, 0.08);
+}
+
+.react-page__ring-fill {
+  stroke: var(--accent);
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.react-page__ring-value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.react-page__ring-number {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.react-page__ring-percent {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-left: 1px;
+}
+
+.react-page__progress-info h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px;
+}
+
+.react-page__progress-info p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.react-page__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.react-page__metric {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+}
+
+[data-theme="dark"] .react-page__metric {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.react-page__metric svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.react-page__metric div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.react-page__metric-value {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.react-page__metric-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.react-page__section-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 16px;
+}
+
+.react-page__learning-path {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .react-page__learning-path {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__path-track {
+  display: flex;
+  flex-direction: column;
+}
+
+.react-page__path-step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.react-page__path-node {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  z-index: 1;
+  transition: all 0.3s;
+}
+
+[data-theme="dark"] .react-page__path-node {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.react-page__path-node--completed {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #000;
+}
+
+.react-page__path-node--current {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.react-page__path-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.react-page__path-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.react-page__path-name--locked {
+  color: var(--text-muted);
+}
+
+.react-page__path-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  padding: 2px 8px;
+  border-radius: 4px;
+  width: fit-content;
+  font-family: var(--font-body);
+}
+
+.react-page__path-connector {
+  width: 2px;
+  height: 20px;
+  margin-left: 17px;
+  margin-top: -1px;
+}
+
+.react-page__path-connector--completed {
+  background: var(--accent);
+}
+
+.react-page__path-connector--pending {
+  background: var(--border);
+}
+
+[data-theme="dark"] .react-page__path-connector--pending {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.react-page__topics {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.react-page__topic-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.react-page__group-name {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.react-page__topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.react-page__topic-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .react-page__topic-card {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__topic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.react-page__topic-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.react-page__topic-score {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  font-family: var(--font-body);
+}
+
+.react-page__topic-bar {
+  height: 6px;
+  background: var(--bg-secondary);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .react-page__topic-bar {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.react-page__topic-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 100px;
+  transition: width 0.8s ease;
+}
+
+.react-page__weak-areas {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-theme="dark"] .react-page__weak-areas {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__weak-areas .react-page__section-title {
+  margin-bottom: 0;
+}
+
+.react-page__weak-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.react-page__weak-card {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+[data-theme="dark"] .react-page__weak-card {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.react-page__weak-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.react-page__weak-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.react-page__weak-score {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ef4444;
+  font-family: var(--font-body);
+}
+
+.react-page__weak-bar {
+  height: 6px;
+  background: var(--border);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.react-page__weak-fill {
+  height: 100%;
+  background: #ef4444;
+  border-radius: 100px;
+}
+
+.react-page__challenge {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--card-radius);
+  padding: 20px 24px;
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .react-page__challenge {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__challenge-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.react-page__challenge-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.react-page__challenge-info h3 {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.react-page__challenge-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px;
+  font-family: var(--font-body);
+}
+
+.react-page__challenge-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.react-page__challenge-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.react-page__challenge-diff {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent-warning, #fbbf24) 12%, transparent);
+  color: var(--accent-warning, #fbbf24);
+  font-family: var(--font-body);
+}
+
+.react-page__challenge-time {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-body);
+}
+
+.react-page__filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 12px 16px;
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .react-page__filters {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__search {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.react-page__search:focus {
+  border-color: var(--accent);
+}
+
+.react-page__search::placeholder {
+  color: var(--text-muted);
+}
+
+.react-page__filter-pills {
+  display: flex;
+  gap: 4px;
+}
+
+.react-page__pill {
+  padding: 5px 12px;
+  border-radius: 100px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+}
+
+[data-theme="dark"] .react-page__pill {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.react-page__pill.active {
+  background: var(--accent);
+  color: #000;
+  border-color: var(--accent);
+}
+
+.react-page__questions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.react-page__question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.react-page__question-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .react-page__question-row {
+  background: rgba(18, 18, 18, 0.6);
+}
+
+.react-page__question-row:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-card);
+}
+
+.react-page__q-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.react-page__q-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.react-page__q-topic {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+}
+
+.react-page__q-difficulty {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.react-page__q-difficulty--easy {
+  background: color-mix(in srgb, var(--accent-success, #34d399) 12%, transparent);
+  color: var(--accent-success, #34d399);
+}
+
+.react-page__q-difficulty--medium {
+  background: color-mix(in srgb, var(--accent-warning, #fbbf24) 12%, transparent);
+  color: var(--accent-warning, #fbbf24);
+}
+
+.react-page__q-difficulty--hard {
+  background: color-mix(in srgb, #ef4444 12%, transparent);
+  color: #ef4444;
+}
+
+.react-page__q-status {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.react-page__q-status--completed {
+  color: var(--accent-success, #34d399);
+}
+
+.react-page__q-status--in-progress {
+  color: var(--accent);
+}
+
+.react-page__q-action {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.react-page__empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+@media (max-width: 768px) {
+  .react-page__header {
+    flex-direction: column;
+  }
+
+  .react-page__header-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .react-page__progress-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .react-page__metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .react-page__topic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .react-page__weak-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .react-page__challenge {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .react-page__challenge-meta {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .react-page__filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .react-page__question-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

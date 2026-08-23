@@ -1,0 +1,32 @@
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 4px;
+}
+
+.filter-tabs__btn {
+  padding: 6px 12px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-body);
+  border-radius: 100px;
+  transition: all 0.2s;
+}
+
+.filter-tabs__btn.active {
+  background: var(--accent);
+  color: #000;
+}
+
+.filter-tabs__btn:hover:not(.active) {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}

@@ -1,0 +1,137 @@
+.todays-goal {
+  display: flex;
+  flex-direction: column;
+}
+
+.todays-goal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.todays-goal__header h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.todays-goal__check {
+  color: var(--accent-success, #34d399);
+}
+
+.todays-goal__progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.todays-goal__label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.todays-goal__count {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+  font-family: var(--font-body);
+}
+
+.todays-goal__bar {
+  width: 100%;
+  height: 10px;
+  background: var(--bg-secondary);
+  border-radius: 100px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+[data-theme="dark"] .todays-goal__bar {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.todays-goal__fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 100px;
+  transition: width 0.8s ease;
+}
+
+.todays-goal__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todays-goal__xp {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-warning, #fbbf24);
+  background: color-mix(in srgb, var(--accent-warning, #fbbf24) 10%, transparent);
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent-warning, #fbbf24) 20%, transparent);
+  font-family: var(--font-body);
+}
+
+.todays-goal__resets {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+}
+
+.todays-goal__completed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.todays-goal__celebrate {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-success, #34d399) 12%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  color: var(--accent-success, #34d399);
+}
+
+.todays-goal__done-text {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px;
+}
+
+.todays-goal__done-sub {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0 0 12px;
+  font-family: var(--font-body);
+}
+
+.todays-goal__xp-claimed {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-warning, #fbbf24);
+  font-family: var(--font-body);
+}

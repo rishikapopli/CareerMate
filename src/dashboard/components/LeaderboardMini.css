@@ -1,0 +1,126 @@
+.leaderboard-mini {
+  display: flex;
+  flex-direction: column;
+}
+
+.leaderboard-mini__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.leaderboard-mini__header h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.leaderboard-mini__view-all {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.leaderboard-mini__you {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+[data-theme="dark"] .leaderboard-mini__you {
+  background: rgba(212, 175, 55, 0.06);
+  border-color: rgba(212, 175, 55, 0.15);
+}
+
+.leaderboard-mini__entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.leaderboard-mini__entry:hover {
+  background: var(--bg-secondary);
+}
+
+.leaderboard-mini__rank {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  width: 28px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.leaderboard-mini__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  font-family: var(--font-display);
+}
+
+[data-theme="dark"] .leaderboard-mini__avatar {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.leaderboard-mini__avatar.you {
+  background: var(--accent);
+  color: #000;
+}
+
+.leaderboard-mini__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.leaderboard-mini__name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.leaderboard-mini__xp {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+}
+
+.leaderboard-mini__badges {
+  display: flex;
+  gap: 4px;
+}
+
+.leaderboard-mini__badges .fire {
+  color: #f97316;
+}
+
+.leaderboard-mini__badges .trophy {
+  color: var(--accent-warning, #fbbf24);
+}
