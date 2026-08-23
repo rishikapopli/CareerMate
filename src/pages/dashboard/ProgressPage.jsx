@@ -142,4 +142,8 @@ export default function ProgressPage() {
       </div>
     </div>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> a3ebac4 (LeaderBoard_1)

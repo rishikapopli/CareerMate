@@ -260,6 +260,7 @@
   border-bottom: none;
 }
 
+<<<<<<< HEAD
 /* Subscription */
 .settings-page__sub-status {
   display: flex;
@@ -357,6 +358,105 @@
   font-weight: 700;
 }
 
+=======
+/* Subscription */
+.settings-page__sub-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: var(--bg-secondary);
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+[data-theme="dark"] .settings-page__sub-status {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.settings-page__sub-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-page__sub-plan {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.settings-page__sub-plan svg {
+  color: var(--accent);
+}
+
+.settings-page__sub-plan-name {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.settings-page__sub-plan-status {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.settings-page__sub-detail {
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: flex;
+  gap: 6px;
+  font-family: var(--font-body);
+}
+
+.settings-page__sub-benefits {
+  padding: 16px 20px;
+  background: var(--bg-secondary);
+  border-radius: 14px;
+}
+
+[data-theme="dark"] .settings-page__sub-benefits {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.settings-page__sub-benefits h4 {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+}
+
+.settings-page__sub-benefits ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-page__sub-benefits li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding-left: 16px;
+  position: relative;
+  font-family: var(--font-body);
+}
+
+.settings-page__sub-benefits li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+>>>>>>> a3ebac4 (LeaderBoard_1)
 /* Danger Zone */
 .settings-page__danger-zone {
   display: flex;
@@ -488,4 +588,8 @@
     align-items: flex-start;
     gap: 10px;
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> a3ebac4 (LeaderBoard_1)
