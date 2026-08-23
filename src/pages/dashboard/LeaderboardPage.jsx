@@ -110,4 +110,8 @@ export default function LeaderboardPage() {
       </div>
     </div>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> a3ebac4 (LeaderBoard_1)
