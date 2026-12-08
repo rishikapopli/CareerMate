@@ -1,0 +1,5 @@
+.auth-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 14px 24px; border: 0; border-radius: 3px; background: var(--accent); color: var(--on-accent); font: 700 0.95rem var(--font-body); cursor: pointer; transition: filter 0.2s; }
+.auth-button:hover:not(:disabled) { filter: brightness(0.9); }
+.auth-button:disabled { opacity: 0.6; cursor: not-allowed; }
+.auth-button__spinner { width: 20px; height: 20px; border: 2px solid color-mix(in srgb, var(--on-accent) 30%, transparent); border-top-color: var(--on-accent); border-radius: 50%; animation: auth-spin 0.6s linear infinite; }
+@keyframes auth-spin { to { transform: rotate(360deg); } }

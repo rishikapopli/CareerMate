@@ -1,0 +1,60 @@
+/* Readiness is the nucleus; every topic is an element tile */
+.react-table { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 26px; padding: 20px; border-radius: 22px; background: var(--bg-card); box-shadow: var(--shadow-soft); }
+.react-core { display: flex; flex-direction: column; padding: 20px; border: 2px solid var(--accent); border-radius: 14px; background: var(--lavender); }
+.react-core > small { font-size: 0.78rem; font-weight: 700; color: var(--text-secondary); }
+.react-core > strong { margin-top: auto; font: 400 6rem/1 var(--font-display); color: var(--accent); }
+.react-core > b { font: 400 2rem var(--font-display); }
+.react-core dl { margin-top: 12px; border-top: 1px solid var(--border-glow); }
+.react-core dl div { display: flex; justify-content: space-between; gap: 8px; padding-top: 8px; font-size: 0.78rem; }
+.react-core dt { color: var(--text-secondary); }
+.react-core dd { font-weight: 700; }
+
+.react-elements { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.react-elements h2 { font-size: 1.45rem; }
+.react-elements p { margin-top: -10px; font-size: 0.82rem; color: var(--text-muted); }
+.react-elements h3 { margin-bottom: 6px; font-size: 0.78rem; color: var(--text-muted); }
+.react-elements ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.react-elements li { display: flex; flex-direction: column; min-width: 0; padding: 7px 8px; border: 1px solid var(--border-glow); border-radius: 10px; background: linear-gradient(to top, var(--lavender) var(--done), transparent var(--done)); transition: transform 0.2s, border-color 0.2s; }
+.react-elements li:hover { border-color: var(--accent); transform: translateY(-3px); }
+.react-elements li.is-empty { border-style: dashed; color: var(--text-muted); }
+.react-elements li small { align-self: flex-end; font-size: 0.68rem; font-weight: 700; color: var(--text-secondary); }
+.react-elements li strong { font: 400 1.75rem/1.1 var(--font-display); }
+.react-elements li span { overflow: hidden; font-size: 0.68rem; white-space: nowrap; text-overflow: ellipsis; }
+
+.react-duo { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 24px; align-items: start; }
+.react-road li { position: relative; display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding-bottom: 18px; }
+.react-road li:last-child { padding-bottom: 0; }
+.react-road li:not(:last-child)::after { content: ''; position: absolute; left: 15px; top: 32px; bottom: 0; border-left: 2px dashed var(--border-glow); }
+.react-road li.is-completed::after { border-left: 2px solid var(--accent) !important; }
+.react-road span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--border-glow); color: var(--text-muted); }
+.react-road .is-completed span { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.react-road .is-current span { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 5px var(--lavender); }
+.react-road b { font-size: 0.9rem; }
+.react-road .is-locked b { font-weight: 500; color: var(--text-muted); }
+.react-road small { font-size: 0.74rem; font-weight: 700; color: var(--accent); }
+
+.react-side { display: flex; flex-direction: column; gap: 16px; }
+.react-weak { padding: 20px 22px; border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow-soft); }
+.react-weak > div:not(.pr-title) { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin-bottom: 14px; font-size: 0.86rem; }
+.react-weak .pr-meter { grid-column: 1 / -1; }
+.react-challenge { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 22px; border: 1.5px dashed var(--accent); border-radius: 18px; }
+.react-challenge small { font: italic 400 1rem var(--font-display); color: var(--accent); }
+.react-challenge h2 { font-size: 1.45rem; }
+.react-challenge p { font-size: 0.86rem; color: var(--text-secondary); }
+.react-challenge__meta { display: flex; gap: 16px; }
+.react-challenge__meta span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* Questions as a two-up deck */
+.react-page .pr-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; background: none; box-shadow: none; }
+.react-page .pr-list li { border: 0; border-radius: 14px; background: var(--bg-card); box-shadow: var(--shadow-soft); }
+.react-page .pr-list button { grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 12px; height: 100%; padding: 15px 16px; }
+.react-page .pr-list .pr-level { grid-column: 3; grid-row: 1; justify-self: end; }
+.react-page .pr-list__status { grid-column: 2; grid-row: 2; }
+.react-page .pr-list__action { grid-column: 3; grid-row: 2; }
+
+@media (max-width: 1000px) {
+  .react-table, .react-duo { grid-template-columns: minmax(0, 1fr); }
+  .react-core > strong { font-size: 4rem; }
+}
+@media (max-width: 760px) { .react-page .pr-list { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .react-elements ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

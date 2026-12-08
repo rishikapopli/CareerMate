@@ -1,0 +1,102 @@
+.howit {
+  padding: 120px 24px;
+  position: relative;
+  background: var(--bg-secondary);
+  transition: background 0.3s ease;
+  contain: layout style;
+}
+
+.howit__inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.howit__header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.howit__label {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-primary);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.howit__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.howit__title-gradient {
+  background: var(--gradient-hero);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.howit__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.howit__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 32px 0;
+  position: relative;
+}
+
+.howit__step-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  width: 60px;
+}
+
+.howit__step-content {
+  flex: 1;
+}
+
+.howit__step-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.howit__step-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.howit__step-line {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  right: 0;
+  height: 1px;
+}
+
+.howit__step:last-child .howit__step-line {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .howit__step {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .howit__step-num {
+    width: auto;
+  }
+}

@@ -1,0 +1,8 @@
+.continue-prep li { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-top: 1px solid var(--border); }
+.continue-prep li:first-child { border-top: 0; padding-top: 0; }
+.continue-prep li > div { flex: 1; min-width: 0; }
+.continue-prep p { font-size: 0.76rem; color: var(--text-muted); }
+.continue-prep__bar { display: block; height: 6px; margin-top: 8px; border-radius: 100px; background: var(--bg-secondary); overflow: hidden; }
+.continue-prep__bar i { display: block; height: 100%; border-radius: 100px; background: var(--accent); animation: dash-grow 1.2s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.continue-prep .dash-btn { padding: 8px 14px; font-size: 0.8rem; }
+@media (max-width: 480px) { .continue-prep li { flex-direction: column; align-items: stretch; gap: 10px; } }

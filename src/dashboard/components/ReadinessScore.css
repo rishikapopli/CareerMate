@@ -1,0 +1,6 @@
+.readiness { position: relative; width: min(100%, 168px); margin: auto 0; padding-top: 6px; }
+.readiness svg { display: block; width: 100%; rotate: -90deg; }
+.readiness circle { fill: none; stroke: var(--lavender); stroke-width: 7; }
+.readiness .readiness__fill { stroke: var(--accent); stroke-linecap: round; }
+.readiness span { position: absolute; inset: 6px 0 0; display: grid; place-content: center; grid-auto-flow: column; align-items: baseline; font: 400 2.8rem var(--font-display); }
+.readiness small { font-size: 0.42em; color: var(--text-muted); }

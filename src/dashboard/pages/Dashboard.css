@@ -1,0 +1,32 @@
+.dashboard-page { display: flex; flex-direction: column; gap: 24px; width: 100%; max-width: 1180px; margin: 0 auto; }
+.dashboard-page h1, .dashboard-page h2 { font-family: var(--font-display); font-weight: 400; color: var(--text-primary); }
+.dashboard-page h2 { font-size: 1.35rem; line-height: 1.25; }
+.dashboard-page h3 { font-family: var(--font-body); font-weight: 700; font-size: 0.95rem; }
+
+/* The one surface used by every section */
+.panel { min-width: 0; padding: 24px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow-soft); }
+.panel__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; margin-bottom: 18px; }
+.panel__head a { white-space: nowrap; font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+.panel__head span { font-size: 0.8rem; color: var(--text-muted); }
+
+.dash-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border: 1px solid transparent; border-radius: 100px; font-size: 0.88rem; font-weight: 700; white-space: nowrap; transition: translate 0.2s, filter 0.2s, background 0.2s; }
+.dash-btn:hover { translate: 0 -1px; }
+.dash-btn:active { translate: 0 0; }
+.dash-btn--primary { background: var(--accent); color: var(--on-accent); }
+.dash-btn--primary:hover { filter: brightness(1.08); }
+.dash-btn--quiet { border-color: var(--border); background: var(--bg-card); color: var(--text-primary); }
+.dash-btn--quiet:hover { background: var(--bg-secondary); }
+
+.dash-row { display: grid; gap: 24px; align-items: stretch; scroll-margin-top: 92px; }
+.dash-row--mission { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); }
+.dash-row--practice, .dash-row--career { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dash-row--activity { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@keyframes dash-grow { from { width: 0; } }
+
+@media (max-width: 1180px) {
+  .dash-row--mission, .dash-row--practice, .dash-row--career, .dash-row--activity { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .dashboard-page, .dash-row { gap: 16px; }
+  .panel { padding: 18px; border-radius: 16px; }
+}
