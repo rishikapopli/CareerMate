@@ -1,7 +1,0 @@
-.auth-input { display: flex; flex-direction: column; gap: 2px; }
-.auth-input__label { font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); }
-.auth-input__field { width: 100%; padding: 9px 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; outline: none; background: transparent; color: var(--text); font: 400 1rem var(--font-body); transition: border-color 0.2s, box-shadow 0.2s; }
-.auth-input__field::placeholder { color: var(--text-muted); }
-.auth-input__field:focus, .auth-layout .auth-input__field:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
-.auth-input--error .auth-input__field { border-color: var(--danger); }
-.auth-input__error { margin: 4px 0 0; font-size: 0.8rem; color: var(--danger); }

@@ -1,9 +1,0 @@
-.resume-health { display: flex; flex-direction: column; }
-.resume-health .panel__head span.resume-health__ats { padding: 3px 10px; border-radius: 100px; background: var(--sage-soft); font-weight: 700; color: var(--sage-text); }
-.resume-health li { display: flex; align-items: center; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--border); font-size: 0.86rem; }
-.resume-health li svg { flex-shrink: 0; color: var(--accent); }
-.resume-health li.resume-health__item--success svg { color: var(--sage); }
-.resume-health li.resume-health__item--warning svg { color: var(--gold); }
-.resume-health__empty { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; color: var(--text-muted); }
-.resume-health .dash-btn { margin-top: auto; align-self: flex-start; }
-.resume-health ul { margin-bottom: 18px; }

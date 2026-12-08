@@ -1,8 +1,0 @@
-.recent-activity li { position: relative; display: flex; align-items: flex-start; gap: 12px; padding-bottom: 18px; }
-.recent-activity li:last-child { padding-bottom: 0; }
-.recent-activity li:not(:last-child)::before { content: ''; position: absolute; left: 16px; top: 36px; bottom: 2px; border-left: 1px solid var(--border); }
-.recent-activity__icon { display: grid; flex-shrink: 0; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--bg-secondary); color: var(--accent); }
-.recent-activity li > div { flex: 1; min-width: 0; }
-.recent-activity h3 { font-size: 0.86rem; }
-.recent-activity p, .recent-activity time { font-size: 0.76rem; color: var(--text-muted); }
-.recent-activity time { white-space: nowrap; }
