@@ -1,0 +1,163 @@
+.gami {
+  padding: 120px 24px;
+  position: relative;
+  contain: layout style;
+}
+
+.gami__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.gami__header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.gami__label {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-primary);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.gami__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.gami__title-gradient {
+  background: var(--gradient-hero);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gami__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.gami__stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.gami__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 24px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+}
+
+.gami__stat-value {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.gami__stat-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.gami__achievements {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.gami__badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  transition: all var(--transition-base);
+  position: relative;
+  cursor: default;
+  opacity: 0.5;
+}
+
+.gami__badge--earned {
+  opacity: 1;
+  border-color: var(--border-glow);
+}
+
+.gami__badge--earned:hover {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-glow);
+}
+
+.gami__badge-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 175, 55, 0.08);
+  transition: background 0.3s ease;
+}
+
+[data-theme="light"] .gami__badge-icon {
+  background: rgba(79, 106, 230, 0.08);
+}
+
+.gami__badge-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.gami__badge--earned .gami__badge-label {
+  color: var(--text-primary);
+}
+
+.gami__badge-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent-success);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .gami__achievements {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gami__stats-row {
+    grid-template-columns: 1fr;
+  }
+  .gami__achievements {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

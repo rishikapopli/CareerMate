@@ -1,0 +1,11 @@
+.overview { display: flex; flex-direction: column; gap: 24px; }
+.welcome { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.welcome__status { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 0.85rem; font-weight: 700; }
+.welcome__status::before { content: ''; width: 10px; height: 10px; background: var(--sage); }
+.dashboard-page .welcome h1 { font-size: clamp(2.1rem, 3.8vw, 3.1rem); line-height: 1.1; }
+.welcome h1 em { color: var(--accent); }
+.welcome h1 + p { margin-top: 8px; color: var(--text-secondary); }
+.welcome__next { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.welcome__next .dash-btn { border-radius: 3px; }
+.welcome__next small { font-size: 0.8rem; color: var(--text-secondary); }
+@media (max-width: 760px) { .welcome__next { align-items: stretch; width: 100%; } }

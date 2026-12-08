@@ -1,0 +1,7 @@
+.ai-rec li { display: flex; gap: 12px; padding: 14px 0; border-top: 1px solid var(--border); }
+.ai-rec li:first-child { border-top: 0; padding-top: 0; }
+.ai-rec__icon { display: grid; flex-shrink: 0; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--gold-soft); color: var(--gold); }
+.ai-rec p { font-size: 0.82rem; color: var(--text-secondary); }
+.ai-rec p.ai-rec__trend { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-weight: 700; color: #b2453c; }
+[data-theme='dark'] .ai-rec p.ai-rec__trend { color: #f0a49c; }
+.ai-rec a { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; font-size: 0.8rem; font-weight: 700; color: var(--accent); }

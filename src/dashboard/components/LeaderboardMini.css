@@ -1,0 +1,8 @@
+.leaderboard-mini li { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 12px; }
+.leaderboard-mini li.is-you { margin-top: 6px; background: var(--lavender); }
+.leaderboard-mini li svg { color: var(--gold); }
+.leaderboard-mini b { width: 26px; font: 400 0.95rem var(--font-display); color: var(--text-muted); }
+.leaderboard-mini__avatar { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--bg-secondary); font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+.leaderboard-mini li.is-you .leaderboard-mini__avatar { background: var(--accent); color: var(--on-accent); }
+.leaderboard-mini__name { flex: 1; min-width: 0; font-size: 0.86rem; font-weight: 600; }
+.leaderboard-mini small { font-size: 0.76rem; color: var(--text-muted); }

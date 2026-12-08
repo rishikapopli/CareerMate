@@ -1,0 +1,89 @@
+.auth-layout {
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --card: #ffffff;
+  --bg: #f8f6f2;
+  --side: #e9e0f7;
+  --text: #201b36;
+  --text-secondary: #5f596f;
+  --text-muted: #777187;
+  --accent: #6845b5;
+  --on-accent: #ffffff;
+  --border: rgba(32, 27, 54, 0.28);
+  --danger: #b2453c;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-synthesis: none;
+}
+
+[data-theme='dark'] .auth-layout {
+  --bg: #15111f;
+  --side: #221b35;
+  --card: #2d2446;
+  --text: #f2eff8;
+  --text-secondary: #bcb5cd;
+  --text-muted: #968eaa;
+  --accent: #b7a0ee;
+  --on-accent: #1d1533;
+  --border: rgba(217, 206, 245, 0.3);
+  --danger: #f0a49c;
+  color-scheme: dark;
+}
+
+.auth-layout :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.auth-layout__side {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  height: 100vh;
+  padding: 32px 40px;
+  overflow: hidden;
+  background: var(--side);
+}
+
+.auth-layout__logo { align-self: flex-start; }
+.auth-layout__logo .brand-logo { height: 40px; }
+
+.auth-layout__scene { display: flex; flex: 1; align-items: center; justify-content: center; width: 100%; min-height: 0; }
+
+/* The candidate pass, hanging from its strap */
+.pass { display: flex; flex-direction: column; align-items: center; width: min(100%, 300px); transform-origin: top center; animation: pass-swing 1.8s cubic-bezier(0.3, 0.7, 0.4, 1) both; }
+.pass__strap { width: 34px; height: clamp(24px, 9vh, 90px); background: var(--accent); }
+.pass__card { width: 100%; padding: 20px 26px 24px; border-top: 6px solid var(--accent); background: var(--card); box-shadow: 0 24px 48px -28px rgba(32, 27, 54, 0.45); }
+.pass__top { display: flex; justify-content: space-between; gap: 8px; font-size: 0.78rem; font-weight: 700; }
+.pass__top span { font: italic 400 0.9rem var(--font-display); color: var(--text-muted); }
+.pass__initial { display: block; margin-top: 18px; font: 400 clamp(3.5rem, 13vh, 6rem)/1 var(--font-display); color: var(--accent); }
+.pass__name { margin-top: 6px; overflow: hidden; font: 400 1.5rem/1.3 var(--font-display); text-overflow: ellipsis; white-space: nowrap; }
+.pass__name--empty { color: var(--text-muted); }
+.pass__tally { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 18px; }
+.pass__tally i { aspect-ratio: 1; border: 1.5px solid var(--accent); transition: background 0.25s; }
+.pass__tally i.is-done { background: var(--accent); }
+.pass__count { margin-top: 10px; font-size: 0.8rem; color: var(--text-muted); }
+@keyframes pass-swing { 0% { rotate: 7deg; } 35% { rotate: -4deg; } 65% { rotate: 2deg; } 85% { rotate: -1deg; } 100% { rotate: 0deg; } }
+@media (prefers-reduced-motion: reduce) { .pass { animation: none; } }
+
+.auth-layout__line { font: 400 clamp(1.5rem, 2.4vw, 2rem)/1.2 var(--font-display); text-align: center; }
+.auth-layout__line em { color: var(--accent); }
+
+.auth-layout__main { display: flex; justify-content: center; padding: 48px 32px; }
+.auth-layout__form { width: 100%; max-width: 380px; margin: auto 0; }
+
+@media (max-width: 860px) {
+  .auth-layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .auth-layout__side { position: static; height: auto; padding: 20px 24px; }
+  .auth-layout__scene, .auth-layout__line { display: none; }
+  .auth-layout__main { padding: 32px 24px; }
+}
+
+.pass__strap { position: relative; }
+.pass__strap::before { content: ''; position: absolute; inset: auto 0 100%; height: 100vh; background: inherit; }
+.pass__name:not(.pass__name--empty) { text-transform: capitalize; }
